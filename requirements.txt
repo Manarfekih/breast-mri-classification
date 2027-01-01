@@ -1,0 +1,42 @@
+
+# Deep Learning
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+torch
+torchvision
+
+# Data manipulation
+numpy
+pandas
+scikit-learn
+
+# Image processing
+Pillow
+opencv-python
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebooks
+jupyter
+ipykernel
+
+# Utilities
+tqdm
+PyYAML
+
+# Application
+streamlit
+
+# Experiment tracking
+mlflow
+
+# Explainability
+grad-cam
+
+# Testing
+pytest
+
+
+mlflow

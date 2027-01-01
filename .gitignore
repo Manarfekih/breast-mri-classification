@@ -1,0 +1,68 @@
+
+# ==========================================
+# Virtual environments
+# ==========================================
+.venv/
+venv/
+env/
+
+# ==========================================
+# Python cache and compiled files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ==========================================
+# Medical dataset - DO NOT UPLOAD
+# ==========================================
+data/
+
+# ==========================================
+# Trained models and checkpoints
+# ==========================================
+models/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# ==========================================
+# MLflow and experiment tracking
+# ==========================================
+mlruns/
+mlflow.db
+mlflow.db-journal
+mlflow.db-shm
+mlflow.db-wal
+
+experiments/*
+!experiments/.gitkeep
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+.idea/
+.vscode/
+
+# ==========================================
+# OS files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.bak
