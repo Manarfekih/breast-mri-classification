@@ -3,8 +3,7 @@
 # Virtual environments
 # ==========================================
 .venv/
-venv/
-env/
+
 
 # ==========================================
 # Python cache and compiled files
